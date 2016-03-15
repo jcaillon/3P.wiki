@@ -8,7 +8,7 @@ Welcome to 3P's wiki page, you can browse the software documentation from the *s
 ***
 ## What is 3P? ##
 
-Please check [this page](../master/README.md) to learn what is 3P.
+Visit [http://jcaillon.github.io/3P/](http://jcaillon.github.io/3P/)
 
 
 ***
